@@ -1,0 +1,101 @@
+Questão 1
+    public static void main ( String [] args){
+        Scanner num = new Scanner (System.in);
+        System.out.println("Digite um número");
+        int num1 = num.nextInt();
+        System.out.println("Digite um número");
+        int num2 = num.nextInt();
+        System.out.println("Digite um número");
+        int num3 = num.nextInt();
+
+        System.out.println("A média é: "+ ((num1+num2+num3)/3));
+      }
+Questão 2
+    public static void main ( String [] args){
+        Scanner num = new Scanner(System.in);
+
+        System.out.print("Digite o primeiro número : ");
+        int num1 = num.nextInt();
+
+        System.out.print("Digite o segundo número : ");
+        int num2 = num.nextInt();
+
+        double resultadoExato = (double) num1 / num2;
+
+        System.out.println("Resultado exato: " + resultadoExato);
+        System.out.println("Parte inteira: " + (num1/num2));
+        System.out.println("Resto da divisão: " + (num1%num2));
+     }
+Questão 3
+    public static void main ( String [] args){
+        Scanner num = new Scanner(System.in);
+
+        System.out.print("Digite número de carros vendido : ");
+        int ncv = num.nextInt();
+        System.out.print("Digite o valor que recebe por carros vendidos : ");
+        int vrcv = num.nextInt();
+        System.out.print("Digite o valor total das vendas : ");
+        int vtv = num.nextInt();
+        System.out.print("Digite o salario fixo : ");
+        int sf = num.nextInt();
+
+        System.out.println("O salario é: "+ (sf+(ncv*vrcv)+(vtv*5/100)));
+    }
+Questão 4
+    public static void main ( String [] args){     
+        Scanner num = new Scanner(System.in);
+
+        System.out.print("Digite um número : ");
+        int Num = num.nextInt();
+        if(Num>0){
+            System.out.println("Esse número é positivo");
+        }else if(Num<0){
+            System.out.println("Esse número é negativo");
+        }else{
+            System.out.println("Esse número é igual a zero");
+        }
+    }
+Questão 5
+    public static void main ( String [] args){
+        for (int i = 1; i <= 10; i++) { // números de 1 a 10
+
+            System.out.println("Tabuada do " + i + ":");
+
+            for (int j = 1; j <= 10; j++) { // multiplicação de 1 a 10
+                System.out.println(i + " x " + j + " = " + (i * j));
+            }
+        }
+        }
+Questão 6
+   public static void main(String[] args) {
+        Scanner num = new Scanner(System.in);
+        System.out.print("Digite o primeiro valor: ");
+        int a = num.nextInt();
+
+        System.out.print("Digite o segundo valor: ");
+        int b = num.nextInt();
+
+        System.out.print("Digite o terceiro valor: ");
+        int c = num.nextInt();
+
+        if (a < b && a < c) {
+            if (b < c) {
+                System.out.println(a + " " + b + " " + c);
+            } else {
+                System.out.println(a + " " + c + " " + b);
+            }
+        } else if (b < a && b < c) {
+            if (a < c) {
+                System.out.println(b + " " + a + " " + c);
+            } else {
+                System.out.println(b + " " + c + " " + a);
+            }
+        } else {
+            if (a < b) {
+                System.out.println(c + " " + a + " " + b);
+            } else {
+                System.out.println(c + " " + b + " " + a);
+            }
+        }
+    }
+}
